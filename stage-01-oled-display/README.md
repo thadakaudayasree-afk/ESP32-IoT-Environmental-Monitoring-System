@@ -3,23 +3,36 @@
 ## Objective
 Interface an ESP32 with an SSD1306 128×64 OLED display using I2C communication.
 
-## Development versions
+## Development Versions
 
-- Version 1: Basic OLED display.
-- Version 2: ESP32 monitoring dashboard.
+### Version 1 – Basic OLED Display
+- ESP32 and SSD1306 OLED interfacing.
+- Basic text display.
+- I2C communication.
+
+**Wokwi Simulation:** [https://wokwi.com/projects/484368927389414401]
+
+### Version 2 – Monitoring Dashboard
+- ESP32 OLED monitoring dashboard.
+- Multiple display elements.
+- I2C communication.
+
+**Wokwi Simulation:** [https://wokwi.com/projects/484369316203531265]
 
 ## Hardware
 - ESP32 DevKit V1
 - SSD1306 OLED 128×64
 
-## Concepts learned
+## Concepts Learned
 - I2C communication
 - SDA and SCL
 - OLED display interfacing
 - ESP32 GPIO configuration
 - Display libraries
 
-## Simulation
-Developed and tested using Wokwi.
+## Development Environment
+- Wokwi Simulator
+- Arduino Framework
+- GitHub
 
 Both versions are maintained separately to preserve development history.
